@@ -1,0 +1,1 @@
+[Home](https://github.com/dragdev-studios/RiftGun/wiki) | [Discord](https://invite.gg/ebot)
