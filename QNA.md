@@ -4,7 +4,7 @@ Open a new [issue](https://github.com/dragdev-studios/RiftGun/issues/new) with t
 ---
 
 ## Is there one-way rifts?
-Yes. `bot.load_extension("riftgun.oneway")
+Yes. `bot.load_extension("riftgun.oneway")`
 ## Can I load both one-way and two-way?
 No. Since OneWay is a subclass of the regular riftgun cog, it has the exact same commands and whatnot.
 ## Did this create "rifts.min.json"?
